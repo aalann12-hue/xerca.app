@@ -1,0 +1,8 @@
+{
+  "name": "XERCA Marketplace",
+  "description": "La plataforma definitiva para encontrar productos, bienes y servicios profesionales en tu radio local. Todo lo que buscás, está Xerca.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}

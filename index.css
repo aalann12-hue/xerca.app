@@ -1,0 +1,27 @@
+
+/* Estilos base para XERCA */
+:root {
+  --primary: #f2930d;
+  --secondary: #181511;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: #f8f7f5;
+}
+
+/* Evitar el scroll elástico en iOS */
+html, body {
+  position: fixed;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+}
+
+#root {
+  height: 100%;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}

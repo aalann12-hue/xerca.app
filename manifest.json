@@ -1,0 +1,21 @@
+
+{
+  "short_name": "XERCA",
+  "name": "XERCA - Todo lo que buscás, está cerca",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1048/1048953.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1048/1048953.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#f2930d",
+  "background_color": "#f8f7f5"
+}
